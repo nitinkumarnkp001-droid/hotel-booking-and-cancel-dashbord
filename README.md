@@ -2,7 +2,7 @@
 #  Hotel Booking & Cancellation Analysis Dashboard (Excel)
 
 ## Dataset used
-- <a href = "(https://github.com/nitinkumarnkp001-droid/hotel-booking-and-cancel-dashbord/blob/main/hotel_booking.csv)"> dataset view </a>
+<a href = "(https://github.com/nitinkumarnkp001-droid/hotel-booking-and-cancel-dashbord/blob/main/hotel_booking.csv)"> dataset view </a>
 
 ##Dashbord
 <a href = "https://github.com/nitinkumarnkp001-droid/hotel-booking-and-cancel-dashbord/blob/main/excel-dashbord.xlsx">
