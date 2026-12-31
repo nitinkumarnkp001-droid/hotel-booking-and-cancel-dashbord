@@ -8,7 +8,7 @@
 <a href = "https://github.com/nitinkumarnkp001-droid/hotel-booking-and-cancel-dashbord/blob/main/excel-dashbord.xlsx">
   dashbord</a>
 ## dastaset used
-<a href = "(https://github.com/nitinkumarnkp001-droid/hotel-booking-and-cancel-dashbord/blob/main/hotel_booking.csv)"> dataset view </a>
+<a href = "(https://github.com/nitinkumarnkp001-droid/hotel-booking-and-cancel-dashbord/blob/main/hotel_booking.csv)">dataset view</a>
 
 ## looking for a customer dashbord
 <img width="520" height="272" alt="excel dashbord" src="https://github.com/user-attachments/assets/780e0371-7032-428a-a117-1424948b3b64" />
